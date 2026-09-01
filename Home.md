@@ -1,0 +1,3 @@
+Welcome to the MP3-Championship wiki!
+
+I think for now all relevant info can be found in README.md. This page will be updated later... 
